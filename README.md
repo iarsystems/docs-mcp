@@ -128,7 +128,7 @@ Documentation coverage will continue to expand over time, with future product re
 - IAR Embedded Workbench for RL78 (EWRL78) 5.20
 - IAR Embedded Workbench for RX (EWRX) 5.20
 - IAR debug probes documentation
-- IAR Library and Migration Support documentation (LMSC)
+- IAR Cloud Licensing Guide (LMSC)
 
 ---
 
